@@ -1,0 +1,27 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+build/
+dist/
+*.egg-info/
+
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+/data/
+/checkpoints/
+/results/
+/runs/
+
+# Local mentoring and development notes
+/AGENTS.md
+/docs/EXPERIMENT_LOG.md
+/docs/INTERVIEW_NOTES.md
+/docs/LEARNING_JOURNAL.md
+/docs/PROGRESS.md
+/docs/PROJECT_DECISIONS.md
+/docs/PROJECT_PLAN.md
