@@ -4,7 +4,18 @@ DeepChess is a learning project to build a neural chess engine in Python. A smal
 
 DeepChess currently loads and validates standard chess positions, plays legal moves, reports game outcomes, and encodes positions as numerical feature planes.
 
-## Try the board
+## Play locally
+
+In a Python 3.11 or newer virtual environment, install the dashboard and start Streamlit.
+
+```shell
+python -m pip install -e ".[dashboard,test]"
+python -m streamlit run dashboard/app.py
+```
+
+Click a piece, then a highlighted destination. The previous move appears in blue, and a checked king appears in red. Two players take turns on the same board. Use **Undo** to take back the last move or **Position (FEN)** to copy the current position or load a new one.
+
+## Try the Python API
 
 In a Python 3.11 or newer virtual environment, install the project and run the tests.
 
