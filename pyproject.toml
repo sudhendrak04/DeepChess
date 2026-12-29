@@ -11,7 +11,8 @@ requires-python = ">=3.11"
 dependencies = ["chess>=2.0,<3", "numpy>=2.0,<3"]
 
 [project.optional-dependencies]
-dashboard = ["streamlit>=1.51,<2"]
+dashboard = ["streamlit>=1.51,<2", "plotly>=6,<7"]
+model = ["torch>=2.7,<3"]
 test = ["pytest>=8"]
 
 [tool.setuptools.packages.find]

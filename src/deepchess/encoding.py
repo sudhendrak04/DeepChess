@@ -5,6 +5,9 @@ import numpy as np
 from numpy.typing import NDArray
 
 
+BOARD_CHANNELS = 19
+
+
 def _board_coordinates(square: chess.Square) -> tuple[int, int]:
     """Return the array row and column measured from a8."""
     return 7 - chess.square_rank(square), chess.square_file(square)
@@ -19,7 +22,7 @@ def encode_board(board: chess.Board) -> NDArray[np.float32]:
     Plane 17 marks a legal en passant target. Plane 18 contains the
     halfmove clock divided by 150 and capped at 1.
     """
-    planes = np.zeros((19, 8, 8), dtype=np.float32)
+    planes = np.zeros((BOARD_CHANNELS, 8, 8), dtype=np.float32)
 
     for square, piece in board.piece_map().items():
         color_offset = 0 if piece.color == chess.WHITE else 6
